@@ -74,4 +74,4 @@ check_interval = 2  # Check for faces every N seconds
 supported_formats = (".png", ".jpg", ".jpeg")
 
 # Success sound (optional)
-sound = "success_sound_effect.mp3"
+sound = "Sounds\\success_sound_effect.mp3"
